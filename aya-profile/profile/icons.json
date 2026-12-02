@@ -1,0 +1,87 @@
+{
+  "Python": {
+    "slug": "python",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Jupyter": {
+    "slug": "jupyter",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Redis": {
+    "slug": "redis",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "MySQL": {
+    "slug": "mysql",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Git": {
+    "slug": "git",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Docker": {
+    "slug": "docker",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Kubernetes": {
+    "slug": "kubernetes",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "AWS": {
+    "slug": "amazonaws",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Zabbix": {
+    "slug": "zabbix",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Java": {
+    "slug": "openjdk",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Spring Boot": {
+    "slug": "springboot",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Angular": {
+    "slug": "angular",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "React": {
+    "slug": "react",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "Vite": {
+    "slug": "vite",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "GitHub": {
+    "slug": "github",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "LinkedIn": {
+    "slug": "linkedin",
+    "path": "",
+    "color": "#F3EEE6"
+  },
+  "E-mail": {
+    "slug": "gmail",
+    "path": "",
+    "color": "#F3EEE6"
+  }
+}

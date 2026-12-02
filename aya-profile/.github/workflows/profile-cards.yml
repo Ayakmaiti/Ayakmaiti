@@ -1,0 +1,46 @@
+name: Actualiser les cartes du profil
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'profile/**'
+      - '.github/workflows/profile-cards.yml'
+  schedule:
+    - cron: '17 4 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer les dépendances
+        run: python -m pip install --upgrade fonttools pillow brotli
+      - name: Générer les cartes SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python profile/render.py
+      - name: Enregistrer les cartes si elles ont changé
+        run: |
+          if [[ -n "$(git status --porcelain profile/cards profile/icons.json)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add profile/cards profile/icons.json
+            git commit -m "chore(profile): refresh animated cards"
+            git push
+          else
+            echo "Aucun changement dans les cartes."
+          fi

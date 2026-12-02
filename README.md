@@ -1,7 +1,7 @@
 ﻿<div align="center">
   <img src="aya-profile/profile/cards/01-header.svg" width="100%" alt="En-tÃªte animÃ© prÃ©sentant Aya Kmaiti, Ã©tudiante en Data Science et Intelligence Artificielle, ses compÃ©tences et ses statistiques GitHub" />
   <br />
-  <img src="https://komarev.com/ghpvc/?username=Ayakmaiti&color=FF8A3D&style=flat-square" alt="Nombre de visites du profil GitHub dâ€™Aya Kmaiti" />
+  <img src="https://komarev.com/ghpvc/?username=Ayakmaiti&color=A78BFA&style=flat-square" alt="Nombre de visites du profil GitHub dâ€™Aya Kmaiti" />
   <br />
   <img src="aya-profile/profile/cards/02-about.svg" width="100%" alt="PrÃ©sentation d'Aya sous forme de conversation en franÃ§ais" />
   <br />

@@ -41,29 +41,3 @@ Modifier les champs `PROFILE_INFO` au dÃ©but de `profile/render.py` :
 
 La quatriÃ¨me carte projet est provisoirement `Spring-MVC-avec-Thymeleaf`. Elle pourra Ãªtre remplacÃ©e par AWS/Zabbix ou Kubernetes lorsque le dÃ©pÃ´t correspondant contiendra les fichiers du projet et une description validÃ©e.
 
-### GÃ©nÃ©ration locale
-
-```bash
-python -m pip install fonttools pillow
-GITHUB_TOKEN="<votre-token>" python profile/render.py
-```
-
-Pour une gÃ©nÃ©ration sans animations SMIL :
-
-```bash
-STATIC=1 python profile/render.py
-```
-
-Les statistiques de contributions nÃ©cessitent un token GitHub. Sans token ou si l'API est indisponible, les cartes utilisent des donnÃ©es d'exemple explicitement marquÃ©es ; elles ne sont pas prÃ©sentÃ©es comme des statistiques rÃ©elles.
-
-### GitHub Actions
-
-Le workflow `profile-cards.yml` actualise les cartes chaque jour, Ã  la demande et lors des changements sous `profile/`. Dans **Settings â†’ Actions â†’ General â†’ Workflow permissions**, sÃ©lectionner **Read and write permissions**.
-
-Secrets :
-
-- `PROFILE_TOKEN` (facultatif, recommandÃ©) : PAT personnel avec la permission `read:user`, utilisÃ© en prioritÃ© pour les contributions privÃ©es ;
-- aucun secret obligatoire : `GITHUB_TOKEN` est fourni automatiquement par Actions et couvre les donnÃ©es publiques accessibles au workflow.
-
-Les images sont des SVG autonomes : aucun JavaScript n'est utilisÃ©. Les animations CSS/SMIL respectent `prefers-reduced-motion`. Les cartes sont contrÃ´lÃ©es pour Ãªtre du XML SVG valide avant Ã©criture.
-

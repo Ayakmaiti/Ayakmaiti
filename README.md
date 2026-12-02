@@ -29,15 +29,4 @@
 
 ---
 
-### Configuration avant publication
-
-Modifier les champs `PROFILE_INFO` au dÃ©but de `profile/render.py` :
-
-- `school_years` : annÃ©es exactes du cursus ;
-- `email` et `linkedin` : coordonnÃ©es rÃ©elles ;
-- `looking` : domaine et date de disponibilitÃ© ;
-- `preferred_tool` : outil favori et courte phrase personnelle ;
-- `kaggle`, `huggingface`, `dockerhub`, `portfolio` : liens facultatifs (laisser vides pour les masquer).
-
-La quatriÃ¨me carte projet est provisoirement `Spring-MVC-avec-Thymeleaf`. Elle pourra Ãªtre remplacÃ©e par AWS/Zabbix ou Kubernetes lorsque le dÃ©pÃ´t correspondant contiendra les fichiers du projet et une description validÃ©e.
 
